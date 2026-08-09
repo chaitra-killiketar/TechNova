@@ -1,0 +1,176 @@
+// 15 quiz questions covering all five technology areas.
+
+export const quizQuestions = [
+  {
+    id: 1,
+    category: 'AI',
+    question: 'What is the main difference between AI and traditional software?',
+    options: [
+      'AI is always faster',
+      'AI learns patterns from data instead of following fixed rules',
+      'AI requires more memory',
+      'AI can only run on specialized hardware',
+    ],
+    correct: 1,
+  },
+  {
+    id: 2,
+    category: 'AI',
+    question: 'In supervised learning, what does the training data contain?',
+    options: [
+      'Only inputs',
+      'Inputs along with the correct labels (answers)',
+      'Random data',
+      'Only outputs',
+    ],
+    correct: 1,
+  },
+  {
+    id: 3,
+    category: 'AI',
+    question: 'Generative AI is best described as systems that...',
+    options: [
+      'Classify images into categories',
+      'Only store and retrieve data',
+      'Create new content such as text, images, or code',
+      'Speed up database queries',
+    ],
+    correct: 2,
+  },
+  {
+    id: 4,
+    category: 'Cloud',
+    question: 'What does SaaS stand for?',
+    options: [
+      'System as a Service',
+      'Software as a Service',
+      'Security as a Service',
+      'Storage as a Service',
+    ],
+    correct: 1,
+  },
+  {
+    id: 5,
+    category: 'Cloud',
+    question: 'Which cloud model gives you the most control over the operating system and software?',
+    options: ['SaaS', 'PaaS', 'IaaS', 'FaaS'],
+    correct: 2,
+  },
+  {
+    id: 6,
+    category: 'Cloud',
+    question: 'A key benefit of cloud computing is...',
+    options: [
+      'You must buy all hardware upfront',
+      'You can scale resources up or down on demand',
+      'It removes the need for any security',
+      'It only works on one device',
+    ],
+    correct: 1,
+  },
+  {
+    id: 7,
+    category: 'Cybersecurity',
+    question: 'In the CIA triad, what does "Integrity" mean?',
+    options: [
+      'Only authorized people can access data',
+      'Systems are available when needed',
+      'Information remains accurate and unaltered',
+      'Data is encrypted at rest',
+    ],
+    correct: 2,
+  },
+  {
+    id: 8,
+    category: 'Cybersecurity',
+    question: 'Phishing attacks primarily target...',
+    options: [
+      'Hardware components',
+      'People, through deceptive messages',
+      'Network cables',
+      'Database indexes',
+    ],
+    correct: 1,
+  },
+  {
+    id: 9,
+    category: 'Cybersecurity',
+    question: 'What is the best way to reduce the impact of a stolen password?',
+    options: [
+      'Use the same password everywhere',
+      'Enable multi-factor authentication',
+      'Write passwords on sticky notes',
+      'Never update software',
+    ],
+    correct: 1,
+  },
+  {
+    id: 10,
+    category: 'Web Development',
+    question: 'Which language is used to structure the content of a web page?',
+    options: ['CSS', 'JavaScript', 'HTML', 'SQL'],
+    correct: 2,
+  },
+  {
+    id: 11,
+    category: 'Web Development',
+    question: 'What does the backend of a web application primarily handle?',
+    options: [
+      'Page layout and colors',
+      'Server logic, APIs, and database operations',
+      'Browser animations',
+      'Font selection',
+    ],
+    correct: 1,
+  },
+  {
+    id: 12,
+    category: 'Web Development',
+    question: 'React is primarily a library for building...',
+    options: [
+      'Operating systems',
+      'Database engines',
+      'User interfaces',
+      'Network protocols',
+    ],
+    correct: 2,
+  },
+  {
+    id: 13,
+    category: 'Future Tech',
+    question: 'What is a qubit?',
+    options: [
+      'A classical bit that is very small',
+      'The unit of information in quantum computing',
+      'A type of network cable',
+      'A cloud storage unit',
+    ],
+    correct: 1,
+  },
+  {
+    id: 14,
+    category: 'Future Tech',
+    question: 'Edge computing refers to processing data...',
+    options: [
+      'Only in centralized clouds',
+      'Near where the data is generated',
+      'On paper documents',
+      'Inside a quantum computer',
+    ],
+    correct: 1,
+  },
+  {
+    id: 15,
+    category: 'Future Tech',
+    question: 'Which of the following is an augmented reality (AR) concept?',
+    options: [
+      'Fully replacing the real world with a virtual one',
+      'Overlaying digital information onto the real world',
+      'Storing data on a blockchain',
+      'Running apps in a browser',
+    ],
+    correct: 1,
+  },
+];
+
+export default quizQuestions;
